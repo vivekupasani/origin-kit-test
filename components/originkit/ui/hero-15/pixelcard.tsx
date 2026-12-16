@@ -506,7 +506,7 @@ export default function PixelCard(props: PixelCardProps) {
 
 const COMPONENT_DEFAULTS = {
     colors: DEFAULT_COLORS,
-    appearFrom: "middle",
+    appearFrom: "middle" as AppearFrom,
     gap: 6,
     pixelSize: 2,
     speed: 80,

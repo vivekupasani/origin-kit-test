@@ -10,8 +10,8 @@ import {
   useState,
   useMemo,
   type CSSProperties,
-  type MouseEvent,
-  type TouchEvent,
+  type MouseEvent as ReactMouseEvent,
+  type TouchEvent as ReactTouchEvent,
 } from "react";
 const RenderTarget = {
   current: () => "preview",
@@ -937,7 +937,7 @@ export default function StickerDrag(__props: StickerDragProps) {
 
   // Mouse down handler
   const handleMouseDown = useCallback(
-    (e: MouseEvent) => {
+    (e: ReactMouseEvent) => {
       e.preventDefault();
       const state = stateRef.current;
       const container = containerRef.current;
@@ -989,7 +989,7 @@ export default function StickerDrag(__props: StickerDragProps) {
 
   // Mouse move handler
   useEffect(() => {
-    const handleMouseMove = (e: MouseEvent) => {
+    const handleMouseMove = (e: globalThis.MouseEvent) => {
       const state = stateRef.current;
       if (!state.held) return;
 
@@ -1113,7 +1113,7 @@ export default function StickerDrag(__props: StickerDragProps) {
 
   // Touch handlers
   const handleTouchStart = useCallback(
-    (e: TouchEvent) => {
+    (e: ReactTouchEvent) => {
       e.preventDefault();
       const touch = e.touches[0];
       if (!touch) return;
@@ -1161,7 +1161,7 @@ export default function StickerDrag(__props: StickerDragProps) {
   );
 
   useEffect(() => {
-    const handleTouchMove = (e: TouchEvent) => {
+    const handleTouchMove = (e: globalThis.TouchEvent) => {
       const touch = e.touches[0];
       if (!touch) return;
 
