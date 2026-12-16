@@ -40,3 +40,20 @@
 @theme {
   --font-covered: "Covered By Your Grace", cursive;
 }
+
+/* originkit:cta-01 */
+/* components/originkit/cta-01.css */
+@theme {
+  --font-manrope: "Manrope", Inter, ui-sans-serif, sans-serif;
+  --font-playfair: "Playfair Display", Inter, ui-sans-serif, sans-serif;
+}
+
+@theme {
+  --animate-logo-orbit: logo-orbit 14s linear infinite;
+}
+
+/* components/originkit/cta-02.css */
+@theme {
+  /* Source uses font-hedvig-serif; shared theme exposes font-hedvig. */
+  --font-hedvig-serif: "Hedvig Letters Serif", Georgia, ui-serif, serif;
+}
