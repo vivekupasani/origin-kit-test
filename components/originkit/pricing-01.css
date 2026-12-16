@@ -1,0 +1,23 @@
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@400;500;600;700&display=swap");
+
+.pricing-01 {
+  background: #f5f5f2;
+  color: #121212;
+  font-family: "Inter Tight", Inter, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.pricing-01 h1,
+.pricing-01 h2,
+.pricing-01 p,
+.pricing-01 span,
+.pricing-01 button,
+.pricing-01 li {
+  font-family: "Inter Tight", Inter, sans-serif;
+}
+
+.pricing-01 .pricing-heading {
+  font-family: "Instrument Serif", Georgia, serif;
+  font-weight: 400;
+  letter-spacing: -0.03em;
+}

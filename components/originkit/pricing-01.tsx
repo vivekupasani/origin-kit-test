@@ -1,10 +1,11 @@
 "use client";
 
+import "./pricing-01.css";
 import { useLayoutEffect, useRef } from "react";
 import { BillingCycleControl, useBillingCycle } from "./ui/billing-toggle";
 
 /** Asset root — flat files in package assets/. */
-const A = "/sections/pricing-01/assets";
+const A = "/originkit/pricing-01";
 
 const PRICE_SUFFIX_EASE = "cubic-bezier(.215,.61,.355,1)";
 
@@ -258,24 +259,24 @@ const Pricing01 = () => {
   const { isYearly, toggleBillingCycle } = useBillingCycle();
 
   return (
-    <main className="min-h-screen bg-[#f4f1f0] px-4 py-16 text-[#111] sm:px-6 sm:py-24">
+    <main className="pricing-01 min-h-screen w-full px-4 py-16 text-[#121212] sm:px-6 sm:py-24">
       <section
         aria-labelledby="pricing-heading"
         className="mx-auto flex w-full max-w-7xl flex-col items-center gap-10"
       >
         <header className="flex max-w-101.25 lg:max-w-205 flex-col items-center gap-4 text-center">
-          <span className="rounded-full bg-white px-2.5 py-2 text-base font-medium leading-none shadow-[0px_1px_0.5px_rgba(0,0,0,0.1)]">
+          <span className="rounded-full border border-black/10 bg-white/70 px-3 py-2 text-sm font-medium leading-none text-[#121212]">
             Pricing &amp; Plans
           </span>
           <div className="flex flex-col items-center gap-3.5">
             <h1
               id="pricing-heading"
-              className="font-switzer font-semibold leading-[1.2] tracking-[-0.04em] text-[clamp(30px,4vw,52px)]"
+              className="pricing-heading font-normal leading-[1.1] text-[clamp(46px,5vw,62px)]"
             >
               Affordable Pricing Plans
             </h1>
 
-            <p className="max-w-155 text-[17px] font-medium leading-6.5 text-[#3d3d3d] sm:text-lg">
+            <p className="max-w-155 text-[17px] leading-[1.55] tracking-[-0.36px] text-[#121212]/60 sm:text-lg">
               Flexible, transparent pricing to support your team’s productivity
               and growth at every stage.
             </p>
@@ -293,25 +294,15 @@ const Pricing01 = () => {
               return (
                 <article
                   key={plan.name}
-                  className={`flex min-w-0 w-full flex-col rounded-[20px] bg-[#EAE4E2] ipad:max-w-[450px] ipad-landscape:max-w-90.5 ${CARD_OUTLINE_SHADOW} ${
-                    plan.isPopular ? "border-2 border-transparent" : ""
+                  className={`flex min-w-0 w-full flex-col rounded-[16px] border border-black/10 bg-white/75 ipad:max-w-[450px] ipad-landscape:max-w-90.5 ${
+                    plan.isPopular ? "border-[#292929] bg-white" : ""
                   }`}
-                  style={
-                    plan.isPopular
-                      ? {
-                          backgroundClip: "padding-box, border-box",
-                          backgroundImage:
-                            "linear-gradient(#EAE4E2, #EAE4E2), linear-gradient(90deg, #fe2e2e 0%, #f3661c 26%, #cf6954 44%, #a752a5 58%, #9348ce 70%, #c31bf6 88%, #e89ef4 100%)",
-                          backgroundOrigin: "padding-box, border-box",
-                        }
-                      : undefined
-                  }
                 >
                   <div
-                    className={`relative z-10 flex flex-col gap-8 bg-white p-5 ${CARD_SURFACE_SHADOW} android-sm:gap-9 android-sm:p-6 iphone:gap-10 iphone:p-7.5 ${
+                    className={`relative z-10 flex flex-col gap-8 bg-transparent p-5 android-sm:gap-9 android-sm:p-6 iphone:gap-10 iphone:p-7.5 ${
                       plan.isPopular
                         ? "-mx-0.5 -mt-0.5 rounded-[20px] rounded-b-[19px] pt-7 android-sm:pt-7.5 iphone:pt-8"
-                        : "rounded-[19px]"
+                        : "rounded-[15px]"
                     }`}
                   >
                     <img
@@ -324,7 +315,7 @@ const Pricing01 = () => {
                     />
 
                     {plan.isPopular && (
-                      <span className="absolute right-2.5 top-2.5 flex items-center justify-center rounded-[100px] bg-[#111] px-2 py-1 text-[14px] font-medium leading-normal whitespace-nowrap text-white iphone:px-2.5 iphone:py-1.5 iphone:text-base">
+                      <span className="absolute right-2.5 top-2.5 flex items-center justify-center rounded-full bg-[#292929] px-2.5 py-1.5 text-[14px] font-medium leading-normal whitespace-nowrap text-white">
                         Most Popular
                       </span>
                     )}
@@ -347,14 +338,14 @@ const Pricing01 = () => {
 
                       <button
                         type="button"
-                        className="flex h-[59px] w-full cursor-pointer items-center justify-center rounded-lg border-t border-white/10 bg-[#111] px-6 text-[17px] font-semibold leading-none text-white transition-colors duration-200 ease-[cubic-bezier(.215,.61,.355,1)] hover:bg-[#2a2a2a] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#111]"
+                        className="flex h-[59px] w-full cursor-pointer items-center justify-center rounded-[12px] border border-black/10 bg-[#292929] px-6 text-[17px] font-semibold leading-none text-white transition-[opacity,transform] duration-200 hover:opacity-90 active:scale-[0.99] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#121212]"
                       >
                         {plan.buttonLabel}
                       </button>
                     </div>
                   </div>
 
-                  <ul className="flex flex-1 flex-col gap-3 rounded-b-[18px] p-5 text-[15px] font-medium leading-normal android-sm:p-6 iphone:p-7.5 iphone:text-[17px]">
+                  <ul className="flex flex-1 flex-col gap-3 rounded-b-[15px] border-t border-black/[0.06] p-5 text-[15px] font-medium leading-normal android-sm:p-6 iphone:p-7.5 iphone:text-[17px]">
                     {plan.features.map((feature) => (
                       <li key={feature} className="flex items-center gap-2">
                         <img
@@ -383,23 +374,19 @@ const Pricing01 = () => {
           </div>
 
           <div className="w-full ipad-landscape:px-18.5">
-            <div className="mx-auto flex w-full flex-col items-center gap-5 rounded-[10px] border border-[#dcd6d0] bg-[#E8E4E2] p-5 ipad:max-w-[450px] ipad-landscape:max-w-none ipad-landscape:flex-row ipad-landscape:items-center ipad-landscape:justify-between ipad-landscape:gap-12.5 ipad-landscape:py-2.5 ipad-landscape:px-5">
+            <div className="mx-auto flex w-full flex-col items-center gap-5 rounded-[16px] border border-black/10 bg-white/75 p-5 ipad:max-w-[450px] ipad-landscape:max-w-none ipad-landscape:flex-row ipad-landscape:items-center ipad-landscape:justify-between ipad-landscape:gap-12.5 ipad-landscape:py-3 ipad-landscape:px-5">
               <p className="text-center text-[16px] font-medium leading-normal text-[#1a1a1a] ipad-landscape:text-left">
                 We just launched our startup program -{" "}
                 <br className="ipad-landscape:hidden" />
                 <span
-                  className="bg-clip-text font-semibold text-transparent"
-                  style={{
-                    backgroundImage:
-                      "linear-gradient(89.99999752581606deg, rgb(255, 47, 47) 0%, rgb(239, 123, 22) 36.277%, rgb(138, 67, 225) 69.752%, rgb(213, 17, 253) 100%)",
-                  }}
+                  className="font-semibold text-[#121212]"
                 >
                   Get 50% off
                 </span>
               </p>
               <button
                 type="button"
-                className="min-h-10 shrink-0 cursor-pointer rounded-md bg-white px-3.5 py-2.5 text-[15px] font-semibold leading-none text-[#111] shadow-[0px_1px_0.5px_rgba(0,0,0,0.08)] transition-colors duration-200 ease-[cubic-bezier(.215,.61,.355,1)] hover:bg-[#f5f3f1] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#111]"
+                className="min-h-10 shrink-0 cursor-pointer rounded-full border border-black/10 bg-[#292929] px-4 py-2.5 text-[15px] font-semibold leading-none text-white transition-opacity duration-200 hover:opacity-90 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#121212]"
               >
                 Apply Now
               </button>
