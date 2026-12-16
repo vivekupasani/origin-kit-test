@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="729" height="729" viewBox="0 0 243 243" fill="none">
+  <defs>
+    <filter id="shadow" x="8" y="12" width="227" height="223" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="3"/>
+      <feOffset dy="3"/>
+      <feComposite in2="SourceAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.18 0 0 0 0 0.15 0 0 0 0 0.12 0 0 0 .22 0"/>
+      <feBlend in2="SourceGraphic" result="shadow"/>
+      <feBlend in="SourceGraphic" in2="shadow" result="shape"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)" transform="rotate(-2 121 123)">
+    <path d="M21 29 41 26l19 4 19-3 19 3 19-4 19 4 19-3 19 4 18-3 20 4 9-2 2 19-4 20 3 19-3 19 4 20-3 18 3 20-4 18 3 19-4 20 3 17-18 3-20-4-18 3-19-4-19 3-20-4-18 3-19-4-19 3-20-3-18 4-19-4-18 3-3-19 4-19-3-20 4-18-3-20 3-18-4-19 3-20-4-18Z" fill="#F8DDE0"/>
+    <path d="m175 30 37 3-32 28-5-31Z" fill="#EDC4CB"/>
+    <path d="m175 30 5 31 32-28" stroke="#D9AAB2" stroke-width="1.2"/>
+    <path d="M44 91c22-5 49-5 77-1" stroke="#B94E60" stroke-width="1.1" stroke-linecap="round" opacity=".45"/>
+    <text x="42" y="112" fill="#493238" font-family="cursive" font-size="14" font-style="italic">This needs to be</text>
+    <text x="42" y="136" fill="#493238" font-family="cursive" font-size="15" font-style="italic" font-weight="600">done ASAP</text>
+    <path d="M42 147c19 2 39 2 58-1" stroke="#B94E60" stroke-width="2" stroke-linecap="round"/>
+    <path d="m101 147 8-7-2 10" stroke="#B94E60" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M111 31c2-10 15-15 24-10 6 3 7 11 2 16l-12 11-13-17Z" fill="#C94F65"/>
+    <path d="m116 35 13 12" stroke="#A83C51" stroke-width="1.5"/>
+  </g>
+</svg>

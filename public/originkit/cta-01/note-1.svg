@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="729" height="729" viewBox="0 0 243 243" fill="none">
+  <defs>
+    <filter id="shadow" x="8" y="12" width="227" height="223" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="3"/>
+      <feOffset dy="3"/>
+      <feComposite in2="SourceAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.18 0 0 0 0 0.15 0 0 0 0 0.12 0 0 0 .22 0"/>
+      <feBlend in2="SourceGraphic" result="shadow"/>
+      <feBlend in="SourceGraphic" in2="shadow" result="shape"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)" transform="rotate(-4 121 124)">
+    <path d="M22 30 43 26l17 3 19-4 18 3 20-4 19 3 19-4 19 4 19-2 17 4 12-1 2 24-3 19 4 20-3 18 3 20-4 19 3 20-4 18 2 18-3 18-18 2-17-3-19 4-18-3-20 4-19-3-19 4-18-4-20 3-19-3-20 4-18-4-18 2-2-19 3-20-4-18 3-19-4-20 4-18-3-20 4-19-3-19 3-18Z" fill="#FFF2AE"/>
+    <path d="m178 27 33 4-29 27-4-31Z" fill="#F6D878"/>
+    <path d="m178 27 4 31 29-27" stroke="#D8BC68" stroke-width="1.2"/>
+    <path d="M54 91c15-11 38-13 57-3" stroke="#BD4C39" stroke-width="2.4" stroke-linecap="round"/>
+    <text x="44" y="112" fill="#35312D" font-family="cursive" font-size="17" font-style="italic" font-weight="600">Good!</text>
+    <text x="44" y="140" fill="#35312D" font-family="cursive" font-size="15" font-style="italic">Redesign the</text>
+    <text x="44" y="162" fill="#35312D" font-family="cursive" font-size="15" font-style="italic">button</text>
+    <path d="M43 171c21 3 43 2 64-1" stroke="#35312D" stroke-width="1.1" stroke-linecap="round" opacity=".35"/>
+    <path d="M113 32c2-10 15-15 24-10 6 3 7 11 2 16l-12 11-13-17Z" fill="#D85843"/>
+    <path d="m118 35 13 12" stroke="#A53B2D" stroke-width="1.5"/>
+  </g>
+</svg>

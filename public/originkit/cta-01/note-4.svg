@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="729" height="729" viewBox="0 0 243 243" fill="none">
+  <defs>
+    <filter id="shadow" x="8" y="12" width="227" height="223" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="3"/>
+      <feOffset dy="3"/>
+      <feComposite in2="SourceAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.18 0 0 0 0 0.15 0 0 0 0 0.12 0 0 0 .22 0"/>
+      <feBlend in2="SourceGraphic" result="shadow"/>
+      <feBlend in="SourceGraphic" in2="shadow" result="shape"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)" transform="rotate(4 121 123)">
+    <path d="M22 28 41 31l19-4 18 3 20-4 18 3 19-3 20 4 18-3 19 4 18-2 12 4-3 19 4 19-3 20 3 19-4 19 3 20-4 18 3 20-4 18 2 19-19 2-18-4-20 3-18-4-20 3-18-4-20 3-18-4-20 3-18-4-19 3-19-3-2-19 4-19-3-20 3-18-4-20 3-18-3-20 4-18-3-20Z" fill="#E9E0F6"/>
+    <path d="m174 29 38 4-33 28-5-32Z" fill="#D5C7EA"/>
+    <path d="m174 29 5 32 33-28" stroke="#BFAED8" stroke-width="1.2"/>
+    <text x="44" y="105" fill="#3E3548" font-family="cursive" font-size="13" font-style="italic">Keep track of</text>
+    <text x="44" y="128" fill="#3E3548" font-family="cursive" font-size="13" font-style="italic">critical details</text>
+    <path d="M43 139c23 3 48 1 77-2" stroke="#78628F" stroke-width="1.1" stroke-linecap="round" opacity=".55"/>
+    <path d="M46 162h67" stroke="#78628F" stroke-width="1" stroke-linecap="round" opacity=".3"/>
+    <path d="M111 31c2-10 15-15 24-10 6 3 7 11 2 16l-12 11-13-17Z" fill="#8066A4"/>
+    <path d="m116 35 13 12" stroke="#644B87" stroke-width="1.5"/>
+  </g>
+</svg>

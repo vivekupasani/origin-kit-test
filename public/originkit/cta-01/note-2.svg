@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="729" height="729" viewBox="0 0 243 243" fill="none">
+  <defs>
+    <filter id="shadow" x="8" y="12" width="227" height="223" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse">
+      <feGaussianBlur stdDeviation="3"/>
+      <feOffset dy="3"/>
+      <feComposite in2="SourceAlpha" operator="out"/>
+      <feColorMatrix values="0 0 0 0 0.18 0 0 0 0 0.15 0 0 0 0 0.12 0 0 0 .22 0"/>
+      <feBlend in2="SourceGraphic" result="shadow"/>
+      <feBlend in="SourceGraphic" in2="shadow" result="shape"/>
+    </filter>
+  </defs>
+  <g filter="url(#shadow)" transform="rotate(3 121 123)">
+    <path d="M21 27 40 30l18-4 20 3 19-4 18 3 19-3 19 4 20-3 18 4 20-2 10 5-2 18 3 19-4 20 3 19-4 20 3 18-4 19 3 20-4 18 2 18-19 2-19-4-18 3-20-4-18 3-19-4-19 3-20-4-18 3-19-4-19 3-18-3-3-19 4-20-3-19 4-20-3-19 3-20-4-18 3-20-4-18Z" fill="#DFF2D5"/>
+    <path d="m172 29 38 3-33 29-5-32Z" fill="#C5E2B8"/>
+    <path d="m172 29 5 32 33-29" stroke="#A9C89B" stroke-width="1.2"/>
+    <path d="M48 91h112" stroke="#75926D" stroke-width="1" opacity=".4"/>
+    <text x="43" y="111" fill="#303B2E" font-family="cursive" font-size="14" font-style="italic">Pay attention</text>
+    <text x="43" y="134" fill="#303B2E" font-family="cursive" font-size="14" font-style="italic">to details</text>
+    <path d="M42 143c28 4 53 3 81 0" stroke="#52684C" stroke-width="1.1" stroke-linecap="round" opacity=".55"/>
+    <text x="43" y="174" fill="#52684C" font-family="cursive" font-size="10" font-style="italic">don’t miss a thing</text>
+    <path d="M112 30c2-10 15-15 24-10 6 3 7 11 2 16l-12 11-13-17Z" fill="#668B5E"/>
+    <path d="m117 34 13 12" stroke="#476742" stroke-width="1.5"/>
+  </g>
+</svg>
