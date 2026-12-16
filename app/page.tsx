@@ -1,4 +1,5 @@
 import Cta02 from "@/components/originkit/cta-01";
+import Faq01 from "@/components/originkit/faq-01";
 import Features06 from "@/components/originkit/features-06";
 import Hero15 from "@/components/originkit/hero-15";
 import Hero37 from "@/components/originkit/hero-37";
@@ -12,6 +13,7 @@ export default function Home() {
       <Features06 />
       <Pricing01 />
       <Cta02 />
+      <Faq01/>
     </div>
   );
 }
